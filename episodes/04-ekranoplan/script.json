@@ -1,0 +1,96 @@
+{
+ "voice": "bm_george",
+ "lines": [
+  {
+   "id": "a1",
+   "say": "This is not a plane.",
+   "cap": "This is not a plane.",
+   "tr": "Bu bir uçak değil.",
+   "gap": 0.15
+  },
+  {
+   "id": "a2",
+   "say": "Officially, it is a ship.",
+   "cap": "Officially, it is a ship.",
+   "tr": "Resmî olarak bir gemi.",
+   "gap": 0.3
+  },
+  {
+   "id": "b1",
+   "say": "It is seventy-four meters long, with eight jet engines.",
+   "cap": "It is 74 meters long, with 8 jet engines.",
+   "tr": "74 metre uzunluğunda, 8 jet motorlu.",
+   "gap": 0.15
+  },
+  {
+   "id": "b2",
+   "say": "And it flew, just a few meters above the sea.",
+   "cap": "And it flew just a few meters above the sea.",
+   "tr": "Ve denizin yalnızca birkaç metre üstünde uçuyordu.",
+   "gap": 0.35
+  },
+  {
+   "id": "c1",
+   "say": "Why so low?",
+   "cap": "Why so low?",
+   "tr": "Neden bu kadar alçak?",
+   "gap": 0.15
+  },
+  {
+   "id": "c2",
+   "say": "Close to the water, a wing makes less drag. It is like riding on a cushion of air.",
+   "cap": "Close to the water, a wing makes less drag. It is like riding on a cushion of air.",
+   "tr": "Suya yakınken kanat daha az sürtünür. Hava yastığında gitmek gibi.",
+   "gap": 0.35
+  },
+  {
+   "id": "d1",
+   "say": "The Soviet Navy put six missile launchers on its back.",
+   "cap": "The Soviet Navy put 6 missile launchers on its back.",
+   "tr": "Sovyet Donanması sırtına altı füze rampası koydu.",
+   "gap": 0.15
+  },
+  {
+   "id": "d2",
+   "say": "Top speed? Five hundred and fifty kilometers an hour.",
+   "cap": "Top speed? 550 kilometers an hour.",
+   "tr": "En yüksek hızı saatte 550 kilometreydi.",
+   "gap": 0.35
+  },
+  {
+   "id": "e1",
+   "say": "But it had one enemy. Waves.",
+   "cap": "But it had one enemy. Waves.",
+   "tr": "Ama tek bir düşmanı vardı: dalgalar.",
+   "gap": 0.15
+  },
+  {
+   "id": "e2",
+   "say": "Even a slightly rough sea could keep it from flying.",
+   "cap": "Even a slightly rough sea could keep it from flying.",
+   "tr": "Hafif dalgalı bir deniz bile uçmasını engelleyebiliyordu.",
+   "gap": 0.35
+  },
+  {
+   "id": "f1",
+   "say": "Only one was ever finished.",
+   "cap": "Only one was ever finished.",
+   "tr": "Yalnızca bir tanesi tamamlandı.",
+   "gap": 0.15
+  },
+  {
+   "id": "f2",
+   "say": "In 2020, they tried to tow it to a museum. And it got stuck, on a beach.",
+   "cap": "In 2020, they tried to tow it to a museum. And it got stuck on a beach.",
+   "tr": "2020'de müzeye çekilirken bir kumsalda karaya oturdu.",
+   "gap": 0.35
+  },
+  {
+   "id": "g1",
+   "say": "The ship that flew over water, was stopped by sand.",
+   "cap": "The ship that flew over water was stopped by sand.",
+   "tr": "Suyun üstünde uçan gemiyi kum durdurdu.",
+   "gap": 0.4
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "voice": "bm_george",
+ "lines": [
+  {
+   "id": "a1",
+   "say": "They call it the Door to Hell.",
+   "cap": "They call it the Door to Hell.",
+   "tr": "Buraya Cehennem Kapısı diyorlar.",
+   "gap": 0.12
+  },
+  {
+   "id": "a2",
+   "say": "And almost everyone gets its story wrong.",
+   "cap": "And almost everyone gets its story wrong.",
+   "tr": "Ve hikâyesini neredeyse herkes yanlış biliyor.",
+   "gap": 0.3
+  },
+  {
+   "id": "b1",
+   "say": "The legend says, that in 1971, Soviet drillers hit a pocket of gas.",
+   "cap": "The legend says that in 1971, Soviet drillers hit a pocket of gas.",
+   "tr": "Efsaneye göre 1971'de Sovyet sondajcılar bir gaz cebine denk geldi.",
+   "gap": 0.12
+  },
+  {
+   "id": "b2",
+   "say": "The ground collapsed.",
+   "cap": "The ground collapsed.",
+   "tr": "Zemin çöktü.",
+   "gap": 0.2
+  },
+  {
+   "id": "b3",
+   "say": "So they set it on fire, and it never went out.",
+   "cap": "So they set it on fire, and it never went out.",
+   "tr": "Onlar da ateşe verdi ve bir daha sönmedi.",
+   "gap": 0.35
+  },
+  {
+   "id": "c1",
+   "say": "But in twenty twenty-six, scientists checked the old satellite photos.",
+   "cap": "But in 2026, scientists checked the old satellite photos.",
+   "tr": "Ama 2026'da bilim insanları eski uydu fotoğraflarına baktı.",
+   "gap": 0.2
+  },
+  {
+   "id": "c2",
+   "say": "1972. The hole is there. But no fire.",
+   "cap": "1972. The hole is there. But no fire.",
+   "tr": "1972. Çukur orada. Ama ateş yok.",
+   "gap": 0.2
+  },
+  {
+   "id": "c3",
+   "say": "Year after year, still dark.",
+   "cap": "Year after year, still dark.",
+   "tr": "Yıllar geçiyor, hâlâ karanlık.",
+   "gap": 0.2
+  },
+  {
+   "id": "c4",
+   "say": "Then, somewhere between late 1987 and early 1988, it lights up.",
+   "cap": "Then, somewhere between late 1987 and early 1988, it lights up.",
+   "tr": "Sonra, 1987 sonu ile 1988 başı arasında birden aydınlanıyor.",
+   "gap": 0.4
+  },
+  {
+   "id": "d1",
+   "say": "So the fire is about sixteen years younger than the legend.",
+   "cap": "So the fire is about 16 years younger than the legend.",
+   "tr": "Yani ateş, efsaneden yaklaşık 16 yaş daha genç.",
+   "gap": 0.2
+  },
+  {
+   "id": "d2",
+   "say": "And there is still no clear record of who lit it.",
+   "cap": "And there is still no clear record of who lit it.",
+   "tr": "Kimin yaktığına dair hâlâ net bir kayıt yok.",
+   "gap": 0.35
+  },
+  {
+   "id": "e1",
+   "say": "Now, the fire is dying.",
+   "cap": "Now, the fire is dying.",
+   "tr": "Şimdi ise ateş sönüyor.",
+   "gap": 0.15
+  },
+  {
+   "id": "e2",
+   "say": "In three years, it lost more than three quarters of its heat.",
+   "cap": "In three years, it lost more than three quarters of its heat.",
+   "tr": "Üç yılda ısısının dörtte üçünden fazlasını kaybetti.",
+   "gap": 0.35
+  },
+  {
+   "id": "f1",
+   "say": "One day, the Door to Hell may just be, a hole in the desert.",
+   "cap": "One day, the Door to Hell may just be a hole in the desert.",
+   "tr": "Bir gün Cehennem Kapısı, çölde sıradan bir çukur olabilir.",
+   "gap": 0.4
+  }
+ ]
+}

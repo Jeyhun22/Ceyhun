@@ -1,0 +1,96 @@
+{
+ "voice": "bm_george",
+ "lines": [
+  {
+   "id": "a1",
+   "say": "Twenty thousand people could hide under this town.",
+   "cap": "20,000 people could hide under this town.",
+   "tr": "Bu kasabanın altına 20.000 kişi saklanabilirdi.",
+   "gap": 0.12
+  },
+  {
+   "id": "a2",
+   "say": "And from up here, you would never know.",
+   "cap": "And from up here, you would never know.",
+   "tr": "Yukarıdan baksan asla anlamazsın.",
+   "gap": 0.3
+  },
+  {
+   "id": "b1",
+   "say": "In 1963, a man in Turkey knocked down a wall in his basement.",
+   "cap": "In 1963, a man in Turkey knocked down a wall in his basement.",
+   "tr": "1963'te Türkiye'de bir adam bodrumundaki duvarı yıktı.",
+   "gap": 0.15
+  },
+  {
+   "id": "b2",
+   "say": "Behind it, was a tunnel.",
+   "cap": "Behind it was a tunnel.",
+   "tr": "Arkasından bir tünel çıktı.",
+   "gap": 0.3
+  },
+  {
+   "id": "c1",
+   "say": "And the tunnel led to a city. Eighty-five meters deep.",
+   "cap": "And the tunnel led to a city. 85 meters deep.",
+   "tr": "Tünel, 85 metre derinliğe inen bir şehre açılıyordu.",
+   "gap": 0.3
+  },
+  {
+   "id": "d1",
+   "say": "Stables. Kitchens. Wine presses. Even a church.",
+   "cap": "Stables. Kitchens. Wine presses. Even a church.",
+   "tr": "Ahırlar, mutfaklar, şaraphaneler. Hatta bir kilise.",
+   "gap": 0.3
+  },
+  {
+   "id": "e1",
+   "say": "But how do you breathe down here?",
+   "cap": "But how do you breathe down here?",
+   "tr": "Peki burada nasıl nefes alınır?",
+   "gap": 0.2
+  },
+  {
+   "id": "e2",
+   "say": "Shafts. More than fifty of them, cut down through the rock.",
+   "cap": "Shafts. More than 50 of them, cut down through the rock.",
+   "tr": "Kayanın içine açılmış 50'den fazla bacayla.",
+   "gap": 0.3
+  },
+  {
+   "id": "f1",
+   "say": "And if an army found the way in?",
+   "cap": "And if an army found the way in?",
+   "tr": "Ya bir ordu girişi bulursa?",
+   "gap": 0.15
+  },
+  {
+   "id": "f2",
+   "say": "They rolled a stone across the tunnel. Around half a ton. And it closed from the inside.",
+   "cap": "They rolled a stone across the tunnel. Around half a ton. And it closed from the inside.",
+   "tr": "Tünele yarım tonluk bir taş yuvarlarlardı. İçeriden kapanırdı.",
+   "gap": 0.35
+  },
+  {
+   "id": "g1",
+   "say": "But here is the strangest part.",
+   "cap": "But here is the strangest part.",
+   "tr": "Ama en tuhafı şu.",
+   "gap": 0.12
+  },
+  {
+   "id": "g2",
+   "say": "After the city was abandoned, people up here still used its wells.",
+   "cap": "After the city was abandoned, people up here still used its wells.",
+   "tr": "Şehir terk edildikten sonra da yukarıdakiler kuyularını kullandı.",
+   "gap": 0.15
+  },
+  {
+   "id": "g3",
+   "say": "They had no idea what their buckets were passing.",
+   "cap": "They had no idea what their buckets were passing.",
+   "tr": "Kovalarının neyin içinden geçtiğini bilmiyorlardı.",
+   "gap": 0.45
+  }
+ ]
+}
