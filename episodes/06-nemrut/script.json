@@ -63,7 +63,14 @@
    "say": "So if you ever come up here for the sunrise, remember.",
    "cap": "So if you ever come up here for the sunrise, remember:",
    "tr": "Bir gün buraya gün doğumu için gelirsen unutma:",
-   "gap": 0.12
+   "gap": 0.35
+  },
+  {
+   "id": "f2",
+   "say": "You may be standing on a king.",
+   "cap": "You may be standing on a king.",
+   "tr": "Bir kralın üstünde duruyor olabilirsin.",
+   "gap": 4.0
   }
  ]
 }

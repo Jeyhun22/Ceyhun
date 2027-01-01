@@ -10,7 +10,7 @@ Both do the same five things:
 2. **A person does one simple thing** (buys a pump, lights a dump) and something huge follows.
 3. **Small steps that grow:** one day, two days, a week, then a pillar, then a hall, then 24 halls.
 4. **A turn near 60 %:** "And here's the weird part."
-5. **The end leads back to the start**, so the replay feels natural.
+5. **The end is a finished sentence** that answers the opening. Never a half sentence that only makes sense on replay: viewers read it as a cut-off video (owner feedback, 1 January 2027). Hold about 3 seconds after the last word while the music resolves.
 
 ## The topic alone is not enough
 The same 3D channel's other Shorts, same style, same voice: 2.2M, 458K, 221K, 187K ... but also 409, 797 and 1.5K.
@@ -27,3 +27,6 @@ Two short sentences. First: a person or thing + an action. Second: the consequen
 vidIQ's benchmark for English Shorts is best on Saturday and Sunday morning, 04:00-10:00 Baku. It is an average, not a promise.
 ## Rule
 Say only what the clip shows. Never label a stock clip with a place that its own page does not name.
+
+## Sound (owner rule, 1 January 2027)
+Every video gets its own original music that fits its story, synthesised in the episode's sound.py so there is nothing to license. Never bake in a popular song. Top quality every time.
