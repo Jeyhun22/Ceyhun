@@ -3,7 +3,7 @@
 Makes narrated 3D Shorts for [@eastofeverywhere](https://www.youtube.com/@eastofeverywhere) with free tools. No paid service, no key and no password is stored here.
 
 ```
-script.json ─ voice.py ─ sound.py ─ render.py ─ check.py ─ release / file ─ Windsor.ai ─ YouTube (private, scheduled)
+script.json ─ voice.py ─ sound.py ─ render.py ─ check.py ─ finished file ─ Windsor.ai ─ YouTube (private, scheduled)
  checked facts  voice,     music,      3D film     refuses                                       │
  EN + TR text   timings    effects                 bad files         data/views.csv ◄─ track.yml ┘
 ```
@@ -40,6 +40,6 @@ The official YouTube Data API is also free, but needs a Google Cloud project and
 4. `python episodes/NAME/sound.py && python tools/render.py episodes/NAME && python tools/check.py episodes/NAME/build/NAME.mp4`
 5. Add it to `publish/queue.json`.
 
-Or, from a phone: **Actions → Render an episode → Run workflow**.
+Or, from a phone: **Actions → Render an episode → Run workflow**. The video is then under *Artifacts* on that run's page for 30 days.
 
 See `research/viewer-needs.md` for the format rules and `research/ideas.md` for the next stories.

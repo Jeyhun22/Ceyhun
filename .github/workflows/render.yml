@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       episode: {description: 'Folder in episodes/, for example 04-ekranoplan', required: true}
-permissions: {contents: write}
+permissions: {contents: read}
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -31,6 +31,6 @@ jobs:
       - run: python "episodes/$EP/sound.py"
       - run: python tools/render.py "episodes/$EP"
       - run: python tools/check.py "episodes/$EP/build/$EP.mp4"
-      - name: Publish the file as a release
-        env: {GH_TOKEN: "${{ github.token }}"}
-        run: gh release create "$EP-r${{ github.run_number }}" "episodes/$EP/build/$EP.mp4" --title "$EP" --notes "Rendered and checked by the workflow."
+      - name: Keep the finished file with this run
+        uses: actions/upload-artifact@v4
+        with: {name: "${{ inputs.episode }}", path: "episodes/${{ inputs.episode }}/build/${{ inputs.episode }}.mp4", retention-days: 30, if-no-files-found: error}
