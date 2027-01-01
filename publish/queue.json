@@ -1,20 +1,73 @@
 {
  "channel": "East of Everywhere",
- "defaults": {"category_id": "27", "made_for_kids": false, "default_language": "en", "default_audio_language": "en", "privacy_status": "private"},
+ "defaults": {
+  "category_id": "27",
+  "made_for_kids": false,
+  "default_language": "en",
+  "default_audio_language": "en",
+  "privacy_status": "private"
+ },
  "limit": "1 upload per day on the free Windsor plan; resets 12:00 Baku",
  "videos": [
-  {"n": 1, "status": "scheduled", "video_id": "7-afn2v8BHw", "publish_at": "2027-01-01T09:30:00+04:00", "title": "This City Is Standing on Sunken Ships"},
-  {"n": 2, "status": "waiting for upload", "file": "02-derinkuyu.mp4", "upload_from": "2027-01-01T12:00:00+04:00", "publish_at": "2027-01-04T19:00:00+04:00",
+  {
+   "n": 1,
+   "status": "scheduled",
+   "video_id": "7-afn2v8BHw",
+   "publish_at": "2027-01-01T09:30:00+04:00",
+   "title": "This City Is Standing on Sunken Ships"
+  },
+  {
+   "n": 2,
+   "status": "waiting for upload",
+   "file": "02-derinkuyu.mp4",
+   "upload_from": "2027-01-01T12:00:00+04:00",
+   "publish_at": "2027-01-04T19:00:00+04:00",
    "title": "20,000 People Could Hide Under This Town",
-   "tags": ["derinkuyu", "underground city", "cappadocia", "turkey", "history", "animation"],
-   "description": "In 1963 a man in Derinkuyu, Turkey, knocked down a basement wall and found a tunnel. It led to a city about 85 meters deep.\n\nSources: Derinkuyu underground city (Wikipedia); Engineers Ireland, on the ventilation shafts and stone doors; Atlas Obscura, on the wells; History.com.\n\nThe 20,000 figure is the commonly quoted estimate, not a census.\n\n3D animation made for this channel. Narration: synthetic voice. English and Turkish subtitles.\n\n#history #turkey #underground"},
-  {"n": 3, "status": "waiting for upload", "file": "03-darvaza.mp4", "upload_from": "2027-01-02T12:00:00+04:00", "publish_at": "2027-01-06T21:00:00+04:00",
+   "tags": [
+    "derinkuyu",
+    "underground city",
+    "cappadocia",
+    "turkey",
+    "history",
+    "animation"
+   ],
+   "description": "In 1963 a man in Derinkuyu, Turkey, knocked down a basement wall and found a tunnel. It led to a city about 85 meters deep.\n\nSources: Derinkuyu underground city (Wikipedia); Engineers Ireland, on the ventilation shafts and stone doors; Atlas Obscura, on the wells; History.com.\n\nThe 20,000 figure is the commonly quoted estimate, not a census.\n\n3D animation made for this channel. Narration: synthetic voice. English and Turkish subtitles.\n\n#history #turkey #underground"
+  },
+  {
+   "n": 3,
+   "status": "waiting for upload",
+   "file": "03-darvaza.mp4",
+   "upload_from": "2027-01-02T12:00:00+04:00",
+   "publish_at": "2027-01-06T21:00:00+04:00",
    "title": "Almost Everyone Gets the Door to Hell Wrong",
-   "tags": ["darvaza", "door to hell", "gates of hell", "turkmenistan", "gas crater", "satellite"],
-   "description": "The legend says the Darvaza gas crater in Turkmenistan has burned since 1971. Old Landsat images say the fire started between September 1987 and February 1988.\n\nSources: study in Geophysical Research Letters and the Universitat Politecnica de Valencia press release, August 2026; Darvaza gas crater (Wikipedia); Capterio, on the falling heat.\n\nWhen the crater itself formed is still uncertain.\n\n3D animation made for this channel. Narration: synthetic voice. English and Turkish subtitles.\n\n#science #turkmenistan #geology"},
-  {"n": 4, "status": "waiting for upload", "file": "04-ekranoplan.mp4", "upload_from": "2027-01-03T12:00:00+04:00", "publish_at": "2027-01-08T18:00:00+04:00",
+   "tags": [
+    "darvaza",
+    "door to hell",
+    "gates of hell",
+    "turkmenistan",
+    "gas crater",
+    "satellite"
+   ],
+   "description": "The legend says the Darvaza gas crater in Turkmenistan has burned since 1971. Old Landsat images say the fire started between September 1987 and February 1988.\n\nSources: study in Geophysical Research Letters and the Universitat Politecnica de Valencia press release, August 2026; Darvaza gas crater (Wikipedia); Capterio, on the falling heat.\n\nWhen the crater itself formed is still uncertain.\n\n3D animation made for this channel. Narration: synthetic voice. English and Turkish subtitles.\n\n#science #turkmenistan #geology"
+  },
+  {
+   "n": 4,
+   "status": "waiting for upload",
+   "file": "04-ekranoplan.mp4",
+   "upload_from": "2027-01-03T12:00:00+04:00",
+   "publish_at": "2027-01-08T18:00:00+04:00",
    "title": "This Is Not a Plane. It's a Ship.",
-   "tags": ["ekranoplan", "lun class", "caspian sea monster", "ground effect", "engineering", "dagestan"],
-   "description": "The Lun-class ekranoplan flew a few meters above the Caspian Sea on eight jet engines. The International Maritime Organization classes craft like this as ships.\n\nSources: Lun-class ekranoplan (Wikipedia); The War Zone; The Aviationist; MiGFlug.\n\nThe tow took place on 31 July 2020 and ended on a beach near Derbent.\n\n3D animation made for this channel, simplified. Narration: synthetic voice. English and Turkish subtitles.\n\n#engineering #aviation #history"}
- ]
+   "tags": [
+    "ekranoplan",
+    "lun class",
+    "caspian sea monster",
+    "ground effect",
+    "engineering",
+    "dagestan"
+   ],
+   "description": "The Lun-class ekranoplan flew a few meters above the Caspian Sea on eight jet engines. The International Maritime Organization classes craft like this as ships.\n\nSources: Lun-class ekranoplan (Wikipedia); The War Zone; The Aviationist; MiGFlug.\n\nThe tow took place on 31 July 2020 and ended on a beach near Derbent.\n\n3D animation made for this channel, simplified. Narration: synthetic voice. English and Turkish subtitles.\n\n#engineering #aviation #history"
+  }
+ ],
+ "note": "The 12:15 check-in on 1 January names an old file for video 2. Use the file names in this list. Delete the branch video-upload-temp only after videos 2, 3 and 4 are all on YouTube.",
+ "files_at": "https://raw.githubusercontent.com/Jeyhun22/Ceyhun/video-upload-temp/"
 }
