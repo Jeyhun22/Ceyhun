@@ -49,7 +49,7 @@ for x,y,a,h in((-6.2,2.0,3.6,2.7),(-1.9,4.6,2.8,2.2),(3.4,2.4,3.2,2.5),(7.4,4.4,
 for i,(x,y,h) in enumerate(((-12,24,11),(-5,32,15),(3,27,10),(10,34,16),(17,26,12),(-20,30,14))):
     rough_grid('c',lambda u,v:((x+h*.32*(1-v)**.8*math.cos(u*6.2832),y+h*.32*(1-v)**.8*math.sin(u*6.2832),h*v),(math.cos(u*6.2832),math.sin(u*6.2832),0)),40,40,w,.5,.4,i)
 light('SUN',(0,0,0),1.1,(.55,.68,1),.05,(math.radians(52),0,math.radians(-28)));light('AREA',(-9,-14,-8),1150,(.92,.86,.82),9,(math.radians(82),0,math.radians(-32)))
-cam=camera(30);DUR=2.7
+cam=camera(30);DUR=3.25
 def draw(t):
-    u=seg(t,.18,2.35);e=u*u*u*(u*(6*u-15)+10);z=lerp(-1.9,-33.2,e);d=lerp(17,21,math.sin(math.pi*e))-3.2*seg(t,1.9,DUR);look(cam,(lerp(-1.6,1.2,e),-d,z+lerp(1.2,.3,e)),(lerp(-1.5,.2,e),0,z))
+    u=seg(t,.18,2.35);e=u*u*u*(u*(6*u-15)+10);z=lerp(-1.9,-33.2,e);d=lerp(17,21,math.sin(math.pi*e))-3.2*seg(t,1.9,3.9);look(cam,(lerp(-1.6,1.2,e),-d,z+lerp(1.2,.3,e)),(lerp(-1.5,.2,e),0,z))
 go(draw,DUR,'/tmp/bl/deep')
