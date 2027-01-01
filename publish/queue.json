@@ -11,17 +11,15 @@
  "videos": [
   {
    "n": 1,
-   "status": "scheduled",
+   "status": "withdrawn: old style",
    "video_id": "7-afn2v8BHw",
-   "publish_at": "2027-01-01T09:30:00+04:00",
    "title": "This City Is Standing on Sunken Ships"
   },
   {
    "n": 2,
-   "status": "waiting for upload",
+   "status": "withdrawn: old style",
    "file": "02-derinkuyu.mp4",
    "upload_from": "2027-01-01T12:00:00+04:00",
-   "publish_at": "2027-01-04T19:00:00+04:00",
    "title": "20,000 People Could Hide Under This Town",
    "tags": [
     "derinkuyu",
@@ -35,10 +33,9 @@
   },
   {
    "n": 3,
-   "status": "waiting for upload",
+   "status": "withdrawn: old style",
    "file": "03-darvaza.mp4",
    "upload_from": "2027-01-02T12:00:00+04:00",
-   "publish_at": "2027-01-06T21:00:00+04:00",
    "title": "Almost Everyone Gets the Door to Hell Wrong",
    "tags": [
     "darvaza",
@@ -52,10 +49,9 @@
   },
   {
    "n": 4,
-   "status": "waiting for upload",
+   "status": "withdrawn: old style",
    "file": "04-ekranoplan.mp4",
    "upload_from": "2027-01-03T12:00:00+04:00",
-   "publish_at": "2027-01-08T18:00:00+04:00",
    "title": "This Is Not a Plane. It's a Ship.",
    "tags": [
     "ekranoplan",
@@ -68,6 +64,6 @@
    "description": "The Lun-class ekranoplan flew a few meters above the Caspian Sea on eight jet engines. The International Maritime Organization classes craft like this as ships.\n\nSources: Lun-class ekranoplan (Wikipedia); The War Zone; The Aviationist; MiGFlug.\n\nThe tow took place on 31 July 2020 and ended on a beach near Derbent.\n\n3D animation made for this channel, simplified. Narration: synthetic voice. English and Turkish subtitles.\n\n#engineering #aviation #history"
   }
  ],
- "note": "The 12:15 check-in on 1 January names an old file for video 2. Use the file names in this list. Delete the branch video-upload-temp only after videos 2, 3 and 4 are all on YouTube.",
+ "note": "The owner rejected the first look on 1 January 2027. Videos 1-4 in the old style are not to be published. New videos are added here after he has seen the new style.",
  "files_at": "https://raw.githubusercontent.com/Jeyhun22/Ceyhun/video-upload-temp/"
 }

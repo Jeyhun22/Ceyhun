@@ -1,0 +1,83 @@
+{
+ "voice": "bm_george",
+ "speed": 1.12,
+ "lines": [
+  {
+   "id": "a1",
+   "say": "In nineteen sixty-three, a man in Turkey knocked down a wall in his basement.",
+   "cap": "In 1963, a man in Turkey knocked down a wall in his basement.",
+   "tr": "1963'te Türkiye'de bir adam bodrumundaki duvarı yıktı.",
+   "gap": 0.12
+  },
+  {
+   "id": "a2",
+   "say": "Behind it, there was a room he had never seen.",
+   "cap": "Behind it, there was a room he had never seen.",
+   "tr": "Arkasında hiç görmediği bir oda vardı.",
+   "gap": 0.18
+  },
+  {
+   "id": "b1",
+   "say": "Behind the room, a tunnel.",
+   "cap": "Behind the room, a tunnel.",
+   "tr": "Odanın arkasında bir tünel.",
+   "gap": 0.15
+  },
+  {
+   "id": "b2",
+   "say": "And behind the tunnel, a whole city.",
+   "cap": "And behind the tunnel, a whole city.",
+   "tr": "Tünelin arkasında koca bir şehir.",
+   "gap": 0.3
+  },
+  {
+   "id": "c1",
+   "say": "Eighty-five meters deep. Stables. Kitchens. Even a church.",
+   "cap": "85 meters deep. Stables. Kitchens. Even a church.",
+   "tr": "85 metre derinlikte. Ahırlar, mutfaklar, hatta bir kilise.",
+   "gap": 0.15
+  },
+  {
+   "id": "c2",
+   "say": "Up to twenty thousand people could hide down here.",
+   "cap": "Up to 20,000 people could hide down here.",
+   "tr": "Burada 20.000 kişi saklanabilirdi.",
+   "gap": 0.3
+  },
+  {
+   "id": "d1",
+   "say": "But look at the doors. Round stones, around half a ton each.",
+   "cap": "But look at the doors. Round stones, around half a ton each.",
+   "tr": "Ama kapılara bak. Her biri yarım tona yakın yuvarlak taşlar.",
+   "gap": 0.15
+  },
+  {
+   "id": "d2",
+   "say": "And they closed from the inside.",
+   "cap": "And they closed from the inside.",
+   "tr": "Ve içeriden kapanıyorlardı.",
+   "gap": 0.25
+  },
+  {
+   "id": "e1",
+   "say": "So this was not a prison. When armies came, whole towns came down here.",
+   "cap": "So this was not a prison. When armies came, whole towns came down here.",
+   "tr": "Yani burası hapishane değildi. Ordular gelince halk buraya iniyordu.",
+   "gap": 0.25
+  },
+  {
+   "id": "f1",
+   "say": "Then, in nineteen twenty-three, the last of them were sent away.",
+   "cap": "Then, in 1923, the last of them were sent away.",
+   "tr": "Sonra 1923'te son kalanlar da gönderildi.",
+   "gap": 0.15
+  },
+  {
+   "id": "f2",
+   "say": "And for forty years, the city was forgotten. Until.",
+   "cap": "And for 40 years, the city was forgotten. Until...",
+   "tr": "Şehir 40 yıl unutuldu. Ta ki...",
+   "gap": 0.1
+  }
+ ]
+}
