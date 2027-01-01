@@ -25,3 +25,5 @@ Two short sentences. First: a person or thing + an action. Second: the consequen
 
 ## Posting time
 vidIQ's benchmark for English Shorts is best on Saturday and Sunday morning, 04:00-10:00 Baku. It is an average, not a promise.
+## Rule
+Say only what the clip shows. Never label a stock clip with a place that its own page does not name.
