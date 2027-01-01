@@ -1,0 +1,69 @@
+{
+ "voice": "bm_george",
+ "speed": 1.12,
+ "lines": [
+  {
+   "id": "a1",
+   "say": "The top of this mountain is fake.",
+   "cap": "The top of this mountain is fake.",
+   "tr": "Bu dağın tepesi sahte.",
+   "gap": 0.2
+  },
+  {
+   "id": "a2",
+   "say": "A king built it. Out of millions of loose stones.",
+   "cap": "A king built it. Out of millions of loose stones.",
+   "tr": "Onu bir kral yaptırdı. Milyonlarca gevşek taşla.",
+   "gap": 0.2
+  },
+  {
+   "id": "b1",
+   "say": "It is fifty meters high. And two thousand years old.",
+   "cap": "It is 50 meters high. And 2,000 years old.",
+   "tr": "50 metre yüksek. Ve 2.000 yaşında.",
+   "gap": 0.15
+  },
+  {
+   "id": "b2",
+   "say": "And he is probably still buried inside.",
+   "cap": "And he is probably still buried inside.",
+   "tr": "Ve kral muhtemelen hâlâ içinde gömülü.",
+   "gap": 0.3
+  },
+  {
+   "id": "c1",
+   "say": "So people went in to find him. Tunnels. Drills. Even dynamite.",
+   "cap": "So people went in to find him. Tunnels. Drills. Even dynamite.",
+   "tr": "Onu bulmak için tünel açtılar, deldiler, hatta dinamit kullandılar.",
+   "gap": 0.2
+  },
+  {
+   "id": "c2",
+   "say": "But the stones are loose. You dig a hole, and the mountain fills it back in.",
+   "cap": "But the stones are loose. You dig a hole, and the mountain fills it back in.",
+   "tr": "Ama taşlar gevşek. Kazdığın çukuru dağ geri dolduruyor.",
+   "gap": 0.3
+  },
+  {
+   "id": "d1",
+   "say": "In the eighties, scientists scanned it. Still no tomb.",
+   "cap": "In the 1980s, scientists scanned it. Still no tomb.",
+   "tr": "1980'lerde bilim insanları taradı. Yine mezar yok.",
+   "gap": 0.3
+  },
+  {
+   "id": "e1",
+   "say": "And here is the strange part. He left giant gods outside. And one statue of himself.",
+   "cap": "And here is the strange part. He left giant gods outside. And one statue of himself.",
+   "tr": "Garip olan şu: Dışarıya dev tanrılar dikti. Bir de kendi heykelini.",
+   "gap": 0.3
+  },
+  {
+   "id": "f1",
+   "say": "So if you ever come up here for the sunrise, remember.",
+   "cap": "So if you ever come up here for the sunrise, remember:",
+   "tr": "Bir gün buraya gün doğumu için gelirsen unutma:",
+   "gap": 0.12
+  }
+ ]
+}

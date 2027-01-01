@@ -53,11 +53,11 @@ def rough_grid(name,f,nu,nv,mat,amp=.1,sc=1,seed=0,smooth=True):
     for j in range(nv):
         for i in range(nu):a=j*(nu+1)+i;F.append((a,a+1,a+nu+2,a+nu+1))
     return obj(name,V,F,mat,smooth)
-def stone(name,w,h,d,mat,seed=0,amp=.05,cuts=5):
+def stone(name,w,h,d,mat,seed=0,amp=.05,cuts=5,rnd=.16,jag=0):
     import bmesh
     bm=bmesh.new();bmesh.ops.create_cube(bm,size=1);bmesh.ops.subdivide_edges(bm,edges=bm.edges[:],cuts=cuts,use_grid_fill=True)
     for v in bm.verts:
-        c=v.co;r=Vector((c.x,c.y,c.z));m=max(abs(r.x),abs(r.y),abs(r.z));rr=r.normalized()*.66;c=r.lerp(rr,.16);p=Vector((c.x*w,c.y*d,c.z*h));p+=p.normalized()*amp*noise.fractal(p*3+Vector((seed*7.3,seed,3)),.9,2.1,4);v.co=p
+        c=v.co;r=Vector((c.x,c.y,c.z));m=max(abs(r.x),abs(r.y),abs(r.z));rr=r.normalized()*.66;c=r.lerp(rr,rnd);p=Vector((c.x*w,c.y*d,c.z*h));p*=1+jag*noise.noise(r*1.7+Vector((seed*3.1,seed,1)));p+=p.normalized()*amp*noise.fractal(p*3+Vector((seed*7.3,seed,3)),.9,2.1,4);v.co=p
     me=bpy.data.meshes.new(name);bm.to_mesh(me);bm.free();me.polygons.foreach_set('use_smooth',[True]*len(me.polygons));me.materials.append(mat);o=bpy.data.objects.new(name,me);bpy.context.collection.objects.link(o);return o
 cl=lambda v,a=0,b=1:max(a,min(b,v));lerp=lambda a,b,t:a+(b-a)*t;seg=lambda t,a,b:cl((t-a)/(b-a));io=lambda t:t*t*(3-2*t);eo=lambda t:1-(1-t)**3
 def go(draw,dur,out):
