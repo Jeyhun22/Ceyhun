@@ -26,7 +26,7 @@ for i,s in enumerate(E['shots']):
         c=f"{out}/src-{abs(hash(s['url']))}.mp4"
         if not os.path.exists(c):sh('curl','-fsSL','--retry','3','-A','Mozilla/5.0','-o',c,s['url'])
         sh('ffmpeg','-y','-v','error','-ss',str(s['from']),'-i',c,'-frames:v',str(n),'-vf',f'fps={FPS},{FIT},eq=contrast=1.04:saturation=1.08',*ENC,o)
-    got=int(subprocess.run(['ffprobe','-v','error','-count_packets','-select_streams','v','-show_entries','stream=nb_read_packets','-of','csv=p=0',o],capture_output=True,text=True).stdout);assert got==n,(i,got,n)
+    got=int(subprocess.run(['ffprobe','-v','error','-count_packets','-select_streams','v','-show_entries','stream=nb_read_packets','-of','csv=p=0',o],capture_output=True,text=True).stdout.strip().strip(','));assert got==n,(i,got,n)
 open(f'{out}/l.txt','w').write(''.join(f"file '{os.path.abspath(x)}'\n" for x in lst));sh('ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',f'{out}/l.txt','-c','copy',f'{out}/cut.mp4')
 font=ImageFont.truetype(next(p for p in glob.glob('/usr/share/fonts/**/Inter-ExtraBold.otf',recursive=True)+glob.glob('/usr/share/fonts/**/Inter-Bold*',recursive=True)),60)
 inp=[];flt='';last='0:v'
