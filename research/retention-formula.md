@@ -28,5 +28,19 @@ vidIQ's benchmark for English Shorts is best on Saturday and Sunday morning, 04:
 ## Rule
 Say only what the clip shows. Never label a stock clip with a place that its own page does not name.
 
-## Sound (owner rule, 1 January 2027)
-Every video gets its own original music that fits its story, synthesised in the episode's sound.py so there is nothing to license. Never bake in a popular song. Top quality every time.
+## Text on screen (owner rule, 2 January 2027)
+English is only spoken. The only text on screen is the Turkish translation: one line at a time, one place near the bottom (y about 0.70), white with a dark outline. No English captions burned in; viewers who want them can turn on YouTube's own.
+
+## Sound (owner rules, 1 and 2 January 2027)
+Use licensed, interesting music chosen for each story. Never a popular song without a licence.
+- Source: Kevin MacLeod (incompetech.com), CC BY 4.0. Catalogue with mood, tempo and instruments: github.com/digitalforgeca/incompetech-royalty-free (pack.json). Audio copies: github.com/Sayshal/minstrel-packs-music-01..04.
+- The exact credit line goes in the description text, and say that the track was edited. A missing credit can bring a Content ID claim.
+- Pick by instrument and place first (qanun, tar, santur for Turkey), then by energy. Avoid his overused comic tracks.
+- Cut it: music from the first frame, the track's loudest entry on the story's turn, the track's own last chord just after the last word. tools/soundlib.py `track()`.
+- Claude cannot hear it. Check levels and speech recognition, and let the owner listen when he wants.
+
+## Opening
+First frame = the strongest picture, with voice and music already running. First sentence = the strange fact. A new picture every 2-3 seconds.
+
+## What to compare after each video
+Chose to view, average percentage viewed, and where the curve drops, always against our own earlier videos. Change one thing at a time. 06 Nemrut (two captions, synthesised music) against 07 Pamukkale (Turkish only, licensed music) is the first comparison.

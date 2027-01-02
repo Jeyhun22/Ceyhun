@@ -1,0 +1,76 @@
+{
+ "voice": "bm_george",
+ "speed": 1.12,
+ "lines": [
+  {
+   "id": "a1",
+   "say": "They built hotels on top of this.",
+   "cap": "They built hotels on top of this.",
+   "tr": "Bunun tepesine oteller diktiler.",
+   "gap": 0.25
+  },
+  {
+   "id": "a2",
+   "say": "White stone terraces, made by warm water.",
+   "cap": "White stone terraces, made by warm water.",
+   "tr": "Sıcak suyun oluşturduğu beyaz taş teraslar.",
+   "gap": 0.3
+  },
+  {
+   "id": "b1",
+   "say": "And right above them: hotels, over an ancient city.",
+   "cap": "And right above them: hotels, over an ancient city.",
+   "tr": "Hemen üstlerinde, antik bir şehrin üzerinde oteller.",
+   "gap": 0.3
+  },
+  {
+   "id": "c1",
+   "say": "The hotels drained the water.",
+   "cap": "The hotels drained the water.",
+   "tr": "Oteller suyu tüketti.",
+   "gap": 0.2
+  },
+  {
+   "id": "c2",
+   "say": "A road was cut across the terraces. Motorbikes rode up the slopes.",
+   "cap": "A road was cut across the terraces. Motorbikes rode up the slopes.",
+   "tr": "Terasların üzerinden yol geçirildi. Yamaçlarda motosikletler gezdi.",
+   "gap": 0.2
+  },
+  {
+   "id": "c3",
+   "say": "And the white turned grey.",
+   "cap": "And the white turned grey.",
+   "tr": "Ve beyaz griye döndü.",
+   "gap": 0.45
+  },
+  {
+   "id": "d1",
+   "say": "So the hotels had to go.",
+   "cap": "So the hotels had to go.",
+   "tr": "Sonunda otellerin gitmesine karar verildi.",
+   "gap": 0.5
+  },
+  {
+   "id": "d2",
+   "say": "The last two were torn down in two thousand and one.",
+   "cap": "The last two were torn down in 2001.",
+   "tr": "Son ikisi 2001'de yıkıldı.",
+   "gap": 0.35
+  },
+  {
+   "id": "e1",
+   "say": "The road is gone too. Today you can still walk here.",
+   "cap": "The road is gone too. Today you can still walk here.",
+   "tr": "Yol da kalktı. Bugün burada hâlâ yürüyebilirsin.",
+   "gap": 0.25
+  },
+  {
+   "id": "f1",
+   "say": "But first, you have to take off your shoes.",
+   "cap": "But first, you have to take off your shoes.",
+   "tr": "Ama önce ayakkabılarını çıkarman gerek.",
+   "gap": 3.2
+  }
+ ]
+}

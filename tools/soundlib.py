@@ -35,3 +35,23 @@ class Mix:
     def finish(s):
         vo,_=sf.read(f'{s.ep}/build/vo.wav');vo=resample_poly(vo,2,1)[:s.N];vo=np.pad(vo,(0,s.N-len(vo)));k=int(.12*R);e=np.convolve(np.abs(vo),np.ones(k)/k,'same');duck=1-.45*np.clip(e/.05,0,1)
         vo=sosfilt(butter(2,75,'high',fs=R,output='sos'),vo);vo=np.tanh(vo/np.max(np.abs(vo))*1.5)*.74;o=s.M*duck[:,None]*.95+vo[:,None];n=int(.02*R);o[-n:]*=np.linspace(1,0,n)[:,None];o[:200]*=np.linspace(0,1,200)[:,None];sf.write(f'{s.ep}/build/mix.wav',np.tanh(o*.95),R)
+
+# instruments (original music per episode)
+nt=lambda m:440*2**((m-69)/12)
+def _pluck(s,at,f,g,pan=0,d=1.4,damp=.994):
+    n=int(R/f);buf=s.rg.uniform(-1,1,n);out=np.zeros(int(d*R))
+    for i in range(0,len(out),n):
+        m=min(n,len(out)-i);out[i:i+m]=buf[:m];buf=damp*.5*(buf+np.roll(buf,1))
+    out*=np.clip((len(out)-np.arange(len(out)))/(.2*R),0,1);s.add(out,at,g,pan)
+def _flute(s,at,f,d,g,pan=0):
+    x=np.arange(int(d*R))/R;v=1+.006*np.sin(2*np.pi*5.2*x)*np.clip(x/.6,0,1);ph=2*np.pi*np.cumsum(f*v)/R
+    w=np.sin(ph)+.25*np.sin(2*ph)+.12*np.sin(3*ph)+.5*s.f(s.rg.normal(size=len(x)),f*.95,f*1.05)
+    s.add(w*np.clip(x/.35,0,1)*np.clip((d-x)/.6,0,1),at,g,pan)
+def _drum(s,at,g):
+    x=np.arange(int(.5*R))/R;s.add(np.sin(2*np.pi*(62*x+1.6*(1-np.exp(-x*30))))*np.exp(-x*11),at,g);s.add(s.f(s.rg.normal(size=len(x)),200,1200)*np.exp(-x*45),at,g*.25)
+Mix.pluck=_pluck;Mix.flute=_flute;Mix.drum=_drum
+def _track(s,path,t0,t1,src0,g,fi=.03,fo=.03):
+    """Licensed track: source second src0 is heard at t0. Credit it in the description."""
+    y,r=sf.read(path);assert r==R;n=int((t1-t0)*R);a=int(src0*R);q=y[a:a+n].copy();x=np.arange(len(q))/R
+    q*=(np.clip(x/fi,0,1)*np.clip((len(q)/R-x)/fo,0,1))[:,None]**.5;i=int(t0*R);q=q[:s.N-i];s.M[i:i+len(q)]+=q*g
+Mix.track=_track
