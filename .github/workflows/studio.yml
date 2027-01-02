@@ -46,8 +46,8 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter && pip install -q pillow
           python3 tools/edit.py make "episodes/$EP" /tmp/bl /tmp/out
-      - name: Put the finished file on the studio-out branch
+      - name: Put the finished file on the studio-EPISODE branch
         run: |
-          mkdir /tmp/pub && cp "/tmp/out/$EP.mp4" "/tmp/out/$EP-sheet.jpg" "/tmp/out/$EP-first.jpg" /tmp/pub/ && cd /tmp/pub && git init -q -b studio-out && git add . 
+          mkdir /tmp/pub && cp "/tmp/out/$EP.mp4" "/tmp/out/$EP-sheet.jpg" "/tmp/out/$EP-first.jpg" /tmp/pub/ && cd /tmp/pub && git init -q -b "studio-$EP" && git add . 
           git -c user.name=studio -c user.email=actions@users.noreply.github.com commit -qm "$EP"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" studio-out
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "studio-$EP"

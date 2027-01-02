@@ -21,7 +21,7 @@ These are the winners only, so they show what can work, not what will happen to 
 | n | Publish | Story | Working title | Status |
 |---|---|---|---|---|
 | 6 | Sun 3 Jan 08:00 | Mount Nemrut | The Top of This Mountain Is Fake. A King Built It. | scheduled |
-| 7 | Wed 6 Jan 04:00 | Pamukkale | They Built Hotels on It. Then They Tore Them All Down. | in the studio |
+| 7 | Wed 6 Jan 04:00 | Pamukkale | They Built Hotels on It. Then They Tore Them All Down. | ready, upload 3 January |
 | 8 | Sat 9 Jan 08:00 | Sarp / Sarpi, the village cut in half | The Border Cut This Village in Half. Pointing Was a Crime. | TREND border; sources below |
 | 9 | Sun 10 Jan 08:00 | Persian ice houses | They Made Ice in the Desert. Without Electricity. | TREND; sources below |
 | 10 | Wed 13 Jan 04:00 | Darvaza | They Checked the Old Photos. The Fire Was Not There. | check sources |

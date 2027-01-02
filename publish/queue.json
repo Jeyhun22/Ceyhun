@@ -101,9 +101,25 @@
       "n": 7,
       "slug": "07-pamukkale",
       "title": "They Built Hotels on It. Then They Tore Them All Down.",
-      "status": "rendering in Studio; check frames, then upload after 12:00 on 3 January",
+      "status": "ready: upload after 12:00 Baku on 3 January (private, publish_at)",
       "publish_at": "2027-01-06T04:00:00+04:00",
-      "music_credit": "\"Return of the Mummy\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/ (edited)"
+      "music_credit": "\"Return of the Mummy\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/ (edited)",
+      "video_url": "https://raw.githubusercontent.com/Jeyhun22/Ceyhun/881e784978877acab9f3234deb9f7e280ab88f68/07-pamukkale.mp4",
+      "description": "They built hotels on top of Pamukkale's white terraces, right over the ruins of ancient Hierapolis. The hotels drained the water, a road was cut across the stone, and the white turned grey. So the hotels had to go: the last two were demolished in 2001.\n\nWould you walk here barefoot?\n\nThe hotels, the road, the drained terraces and the demolition are a 3D reconstruction, not archive footage. The narration is a synthetic voice.\n\nSources: UNESCO State of Conservation report (whc.unesco.org/en/soc/2602), Turkish Ministry of Culture and Tourism, CNN, g20.org.tr/pamukkale-turkey\n\nFootage: Mahmut Yılmaz, Anna Shvets, Rose TheGuide, Roman Odintsov (Pexels). The barefoot clip shows travertine terraces; its exact place is not named by its author.\n\nMusic: \"Return of the Mummy\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nThe track was edited.\n\n#history #turkey #pamukkale",
+      "tags": [
+        "pamukkale",
+        "hierapolis",
+        "turkey",
+        "history",
+        "travertine",
+        "abandoned hotels",
+        "unesco",
+        "strange places"
+      ],
+      "category": "27",
+      "made_for_kids": false,
+      "language": "en",
+      "checked": "2 January: 16 shots looked at, Turkish text on every line, -15.1 LUFS, 32.5 s"
     }
   ],
   "note": "The owner rejected the first look on 1 January 2027: items marked withdrawn must not be published. New look starts at n=5.",
